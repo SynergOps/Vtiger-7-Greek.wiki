@@ -18,7 +18,7 @@ modify as:
 var instance = new ExtensionStore_ExtensionStore_Js();
 //instance.registerEvents();
 ```
-### Method 1 - Create module file
+### Method 2 - Create module file
 
 Create a file BannerRemover.php in the root of vtiger installation and add the following code
 
@@ -38,3 +38,9 @@ Save and exit. Then make give the permissions
 sudo chown www-data:www-data BannerRemover.php
 ```
 Then run it by going to yourvtigerdomain/BannerRemover
+
+### Method 3 - Download VGSHideBanners-V2.0
+
+Download and install the module VGSHideBanners
+
+https://sourceforge.net/projects/vgshidebannersads/files/latest/download
