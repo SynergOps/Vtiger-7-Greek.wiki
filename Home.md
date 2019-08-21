@@ -1,4 +1,4 @@
-Welcome to the vtiger7-greek-translation wiki!
+Customization and vtiger7 translation wiki!
 
 
 * [Company logo - Favicon - Background - Advertisements](https://github.com/Utappia/vtiger7-greek-translation/wiki/Company-logo---Favicon---Background---Advertisements)
