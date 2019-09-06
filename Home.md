@@ -1,6 +1,9 @@
 ### Customization and vtiger 7 translation wiki!
 
 * Official Documentation: https://www.vtiger.com/docs/?mode=articles&type=ANSWER
+* Release Notes: https://community.vtiger.com/help/vtigercrm/releasenotes.html
+* Help : http://community.vtiger.com/help
+* Discussion: https://discussions.vtiger.com 
 
 **Customization**:
 
@@ -25,8 +28,8 @@
 1. ├── Install.php (100%)
 1. ├── Invoice.php (100%)
 1. ├── Leads.php (100%)
-1. ├── Migration.php (0%)
-1. ├── ModuleManager.php (0%)
+1. ├── Migration.php (100%)
+1. ├── ModuleManager.php (100%)
 1. ├── Portal.php (100%)
 1. ├── Potentials.php (100%)
 1. ├── PriceBooks.php (100%)
