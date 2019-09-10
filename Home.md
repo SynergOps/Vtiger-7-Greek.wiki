@@ -41,7 +41,7 @@
 1. ├── Rss.php (100%)
 1. ├── SalesOrder.php (100%)
 1. ├── Settings
-1. │   ├── CronTasks.php (0%)
+1. │   ├── CronTasks.php (100%)
 1. │   ├── Currency.php (100%)
 1. │   ├── Groups.php (0%)
 1. │   ├── LayoutEditor.php (100%)
