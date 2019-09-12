@@ -22,6 +22,7 @@
 1. ├── CustomerPortal_Client.php (100%)
 1. ├── Documents.php (100%)
 1. ├── Emails.php (100%)
+1. ├── EmailTemplates.php
 1. ├── Events.php (100%)
 1. ├── Faq.php (100%)
 1. ├── Google.php
@@ -73,6 +74,7 @@
 1. │   ├── Profiles.php (100%)
 1. │   ├── Roles.php (100%)
 1. │   ├── SharingAccess.php (100%)
+1. │   ├── SMSNotifier.php
 1. │   ├── Vtiger.php (100%)
 1. │   ├── Webforms.php
 1. │   └── Workflows.php (100%)
