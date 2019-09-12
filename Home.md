@@ -15,14 +15,14 @@
 **Translation Files**
 
 1. ├── Accounts.php (100%)
-1. ├── Assets.php
+1. ├── Assets.php (100%)
 1. ├── Calendar.php (100%)
 1. ├── Campaigns.php (100%)
 1. ├── Contacts.php (100%)
 1. ├── CustomerPortal_Client.php (100%)
 1. ├── Documents.php (100%)
 1. ├── Emails.php (100%)
-1. ├── EmailTemplates.php
+1. ├── EmailTemplates.php (100%)
 1. ├── Events.php (100%)
 1. ├── Faq.php (100%)
 1. ├── Google.php
@@ -67,14 +67,14 @@
 1. │   ├── MailConverter.php (100%)
 1. │   ├── MenuEditor.php (100%)
 1. │   ├── ModuleManager.php (100%)
-1. │   ├── PBXManager.php
+1. │   ├── PBXManager.php (100%)
 1. │   ├── PickListDependency.php (100%)
 1. │   ├── Picklist.php (100%)
 1. │   ├── Potentials.php (100%)
 1. │   ├── Profiles.php (100%)
 1. │   ├── Roles.php (100%)
 1. │   ├── SharingAccess.php (100%)
-1. │   ├── SMSNotifier.php
+1. │   ├── SMSNotifier.php (100%)
 1. │   ├── Vtiger.php (100%)
 1. │   ├── Webforms.php
 1. │   └── Workflows.php (100%)
