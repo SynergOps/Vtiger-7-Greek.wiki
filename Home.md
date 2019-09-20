@@ -28,7 +28,7 @@
 1. ├── Google.php (100%)
 1. ├── HelpDesk.php (100%)
 1. ├── Home.php (100%)
-1. ├── Import.php
+1. ├── Import.php (100%)
 1. ├── Install.php (100%)
 1. ├── Invoice.php (100%)
 1. ├── Leads.php (100%)
