@@ -25,7 +25,7 @@
 1. ├── EmailTemplates.php (100%)
 1. ├── Events.php (100%)
 1. ├── Faq.php (100%)
-1. ├── Google.php
+1. ├── Google.php (100%)
 1. ├── HelpDesk.php (100%)
 1. ├── Home.php (100%)
 1. ├── Import.php
