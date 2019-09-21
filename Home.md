@@ -58,7 +58,7 @@
 1. ├── Settings ──────────────── 
 1. │   ├── CronTasks.php (100%)
 1. │   ├── Currency.php (100%)
-1. │   ├── CustomerPortal.php
+1. │   ├── CustomerPortal.php (100%)
 1. │   ├── EmailTemplate.php (100%)
 1. │   ├── ExtensionStore.php
 1. │   ├── Groups.php (100%)
