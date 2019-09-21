@@ -60,7 +60,7 @@
 1. │   ├── Currency.php (100%)
 1. │   ├── CustomerPortal.php (100%)
 1. │   ├── EmailTemplate.php (100%)
-1. │   ├── ExtensionStore.php
+1. │   ├── ExtensionStore.php (100%)
 1. │   ├── Groups.php (100%)
 1. │   ├── LayoutEditor.php (100%)
 1. │   ├── Leads.php (100%)
