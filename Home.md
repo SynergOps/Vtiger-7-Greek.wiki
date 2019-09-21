@@ -34,28 +34,28 @@
 1. ├── Leads.php (100%)
 1. ├── MailManager.php (100%)
 1. ├── Migration.php (100%)
-1. ├── Mobile.php
-1. ├── ModComments.php
-1. ├── ModTracker.php
+1. ├── Mobile.php (100%)
+1. ├── ModComments.php (100%)
+1. ├── ModTracker.php (100%)
 1. ├── ModuleManager.php (100%)
 1. ├── PBXManager.php (100%)
 1. ├── Portal.php (100%)
 1. ├── Potentials.php (100%)
 1. ├── PriceBooks.php (100%)
 1. ├── Products.php (100%)
-1. ├── ProjectMilestone.php
-1. ├── Project.php
-1. ├── ProjectTask.php
+1. ├── ProjectMilestone.php (100%)
+1. ├── Project.php (100%)
+1. ├── ProjectTask.php (100%)
 1. ├── Proposal.php (empty file)
 1. ├── PurchaseOrder.php (100%)
 1. ├── Quotes.php (100%)
-1. ├── RecycleBin.php
+1. ├── RecycleBin.php (100%)
 1. ├── Reports.php (100%)
 1. ├── Rss.php (100%)
 1. ├── SalesOrder.php (100%)
-1. ├── ServiceContracts.php
-1. ├── Services.php
-1. ├── Settings
+1. ├── ServiceContracts.php (100%)
+1. ├── Services.php (100%)
+1. ├── Settings ──────────────── 
 1. │   ├── CronTasks.php (100%)
 1. │   ├── Currency.php (100%)
 1. │   ├── CustomerPortal.php
@@ -76,11 +76,11 @@
 1. │   ├── SharingAccess.php (100%)
 1. │   ├── SMSNotifier.php (100%)
 1. │   ├── Vtiger.php (100%)
-1. │   ├── Webforms.php
+1. │   ├── Webforms.php (100%)
 1. │   └── Workflows.php (100%)
-1. ├── SMSNotifier.php
+1. ├── SMSNotifier.php (100%)
 1. ├── Users.php (100%)
 1. ├── Vendors.php (100%)
 1. ├── Vtiger.php (100%)
 1. ├── Webservices.php (100%)
-1. └── WSAPP.php
+1. └── WSAPP.php (100%)
