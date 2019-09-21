@@ -32,7 +32,7 @@
 1. ├── Install.php (100%)
 1. ├── Invoice.php (100%)
 1. ├── Leads.php (100%)
-1. ├── MailManager.php
+1. ├── MailManager.php (100%)
 1. ├── Migration.php (100%)
 1. ├── Mobile.php
 1. ├── ModComments.php
