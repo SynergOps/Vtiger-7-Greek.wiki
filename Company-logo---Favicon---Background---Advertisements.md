@@ -45,7 +45,19 @@ about line 14 change background: `url(layouts/v7/resources/Images/login-backgrou
 to your newbackground.*** background: `url(layouts/v7/resources/Images/login-background_own.jpg);`
 
 ### How to remove or edit standard vtiger advertisements on vtiger 7 Login Page?
-Now you can remove it or add it text that you want.
+
+You can find line 209: `<div class=”col-lg-5″>` and change it to` <div class=”col-lg-4 col-lg-offset-4″>` so to make the login box center
+Also find:
+
+```
+.loginDiv {
+     width: 380px;
+     margin: 0 auto;
+     border-radius: 4px;
+     box-shadow: 0 0 10px gray;
+     background-color: #FFFFFF;
+```
+and change `box-shadow: 0 0 10px gray;` to `box-shadow: 0 0 60px black;` to add more shadow to the background of login box so that it pops more.
 
 Again you need to open: **[vTigerROOT]/layouts/v7/modules/Users/Login.tpl**
 
@@ -74,7 +86,7 @@ remove almost all lines. Keep only these 2 lines
 <div class="col-lg-1">
     </div>
 ```
-also you can find line 209: `<div class=”col-lg-5″>` and change it to` <div class=”col-lg-4 col-lg-offset-4″>` so to make the login box
+
 
 You can also replace vtiger advertisements by your own texts
 find about line 259 this code
