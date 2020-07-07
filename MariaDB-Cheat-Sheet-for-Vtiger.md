@@ -3,6 +3,7 @@
 * storage_engine = InnoDB
 * local_infile = ON (under [mysqld] section)
 * sql_mode = empty (or NO_ENGINE_SUBSTITUTION) for MySQL 5.6+
+* collation = utf8
 
 Για επιβεβαιώσουμε οτι το mariaDB τα έχει ενεργά, ελέγχουμε με τις παρακάτω εντολές:
 
@@ -33,4 +34,17 @@ show global variables like 'local_infile';
 +---------------+--------------------------------------------+
 | sql_mode      | NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION |
 +---------------+--------------------------------------------+
+```
+**Collation:**
+```
+select * from information_schema.schemata;
++--------------+--------------------+----------------------------+------------------------+----------+
+| CATALOG_NAME | SCHEMA_NAME        | DEFAULT_CHARACTER_SET_NAME | DEFAULT_COLLATION_NAME | SQL_PATH |
++--------------+--------------------+----------------------------+------------------------+----------+
+| def          | information_schema | utf8                       | utf8_general_ci        | NULL     |
+| def          | mysql              | utf8mb4                    | utf8mb4_general_ci     | NULL     |
+| def          | performance_schema | utf8                       | utf8_general_ci        | NULL     |
+| def          | phpmyadmin         | utf8mb4                    | utf8mb4_general_ci     | NULL     |
+| def          | vt_Karavasi        | utf8                       | utf8_general_ci        | NULL     |
++--------------+--------------------+----------------------------+------------------------+----------+
 ```
