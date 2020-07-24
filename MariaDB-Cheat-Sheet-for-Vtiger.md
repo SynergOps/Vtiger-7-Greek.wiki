@@ -106,3 +106,8 @@ Luckily, this can easily be done in one go using the command-line mysqlcheck uti
 $ mysqlcheck -u root -p --auto-repair --optimize --all-databases
 ```
 This will prompt for the root user’s password, after which all tables in all databases will be repaired and optimized.
+
+To view users:
+```
+SELECT User, Host FROM mysql.user;
+```
