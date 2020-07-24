@@ -107,7 +107,24 @@ $ mysqlcheck -u root -p --auto-repair --optimize --all-databases
 ```
 This will prompt for the root user’s password, after which all tables in all databases will be repaired and optimized.
 
-To view users:
+To view users and allowed connections:
 ```
 SELECT User, Host FROM mysql.user;
+```
+To enable remote connection to mariadb:
+```
+sudo vim /etc/mysql/mariadb.conf.d/50-server.cnf
+```
+change `bind-address` to `#bind-address` and save, exit, restart mariadb.
+Login to mariadb
+```
+sudo mysql
+```
+Grant access to specific user from a rage of ip subnet
+```
+grant all privileges on dbname.* to 'username'@'`192.168.1.%' identified by 'the-password' with grant option;
+```
+Then allow firewall:
+```
+sudo ufw allow from 192.168.1.0/24 to any port 3306
 ```
