@@ -101,3 +101,12 @@ replace these lines with our example
    </div>
 ```
 
+You can change footer content and links in **[vTigerROOT]/layouts/v7/modules/Vtiger/Footer.tpl**
+```
+<footer class="app-footer">
+	<p>
+		Powered by SolidarIT CRM - {$VTIGER_VERSION}&nbsp;&nbsp;© 2019 - {date('Y')}&nbsp;&nbsp;
+		<a href="//www.solidarit.gr" target="_blank">SolidarIT</a>&nbsp;|&nbsp;
+	</p>
+</footer>
+```
